@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Allow: /parent-portal
+Allow: /tutor-portal
+Allow: /curriculum
+Allow: /contact
+Allow: /careers
+Allow: /careers/
+Allow: /jobs
+Allow: /jobs/
+Allow: /register/parent
+Allow: /register/tutor
+Allow: /home-tutors-addis-ababa
+Allow: /home-tutors-adama
+Allow: /home-tutors-hawassa
+Allow: /home-tutors-bishoftu
+Allow: /home-tutors-bahir-dar
+Allow: /home-tutors-dire-dawa
+Allow: /home-to-home-tutoring-ethiopia
+Allow: /online-tutoring-ethiopia
+Allow: /grade-12-euee-exam-prep
+Allow: /international-curriculum-tutors
+Allow: /academic-skills-training
+Allow: /tutoring-packages-pricing
+
+Sitemap: https://adortutorial.com/sitemap.xml
